@@ -5,29 +5,43 @@
 <h1 align="center">Hey, I'm Hongtao 👋</h1>
 
 <p align="center">
-  ECE grad student @ Brown 🐻 · I teach computers to see in 3D 👀 · guitarist on the side 🎸
+  ECE grad student @ Brown 🐻 · building robots that <b>see, understand, and interact with</b> the physical world 🤖 · guitarist on the side 🎸
+</p>
+
+<p align="center">
+  <a href="https://eric031212.github.io"><img src="https://img.shields.io/badge/Homepage-eric031212.github.io-6E9EF0?style=flat-square&logo=githubpages&logoColor=white" /></a>
+  <img src="https://img.shields.io/badge/Seeking-PhD%20positions%20·%20Fall%202028-ff7a59?style=flat-square" />
 </p>
 
 ---
 
-### 🙋 A bit about me
+### 🧭 What I work on
 
-- 📍 Living in Providence, RI, doing my Sc.M. at Brown. I came over from China 🇨🇳 after a CS undergrad
-- 🧊 Mostly nerding out about **3D vision**: Gaussian splats, and making 3D humans actually *hold* things without their hands phasing through the cup
-- 🎸 15 years of guitar. If the code won't compile, I'm probably playing something
-- 🤖 Dream combo: robots 🤝 music (yes, that's what the banner is about)
-- 🛠️ I don't only do research, either. I'm happy shipping Flask backends and messy-but-working web apps too
+One question ties my work together: **how can a robot see, understand, and act in the physical world?**
+
+| | | |
+|---|---|---|
+| 👀 **See the world** | 3D / 4D reconstruction with Gaussian Splatting, dynamic scenes, human pose | [SCGC](https://github.com/Eric031212/SCGC) (VRCAI 2025) · monocular 4D reconstruction |
+| 🧠 **Understand the world** | Latent representations, world models, self-supervised learning | Exploring: world models & latent dynamics · contrastive representation learning |
+| 🤝 **Interact with the world** | Humanoid–object interaction from language, in kinematics and in physics | **T2HOI** (current focus) · [RetHOI](https://github.com/Eric031212/RetHOI) |
 
 ### 🌱 Right now
 
-- 🔧 Contributing to open source: I added **SSL-EY** to the [stable-pretraining](https://github.com/galilai-group/stable-pretraining) library
-- 📦 Cleaning up my old research code so it's open-sourced here
-- 💬 Open to chatting about research, collabs, or just cool demos!
+- 🦾 **T2HOI** (main focus): teaching a simulated humanoid with dexterous hands to interact with objects from language, so the motion actually works in physics. With Prof. Huaizu Jiang's group and Zichong Meng at Northeastern University
+- 🩺 **Prompting medical VLMs** with Dr. Jiaxi Yang (Columbia): a training-free study of how prompting affects the reliability of general vs. medical vision-language models. Under review at **MIDL 2027**
+- 🔧 Open source: I added **SSL-EY** to the [stable-pretraining](https://github.com/galilai-group/stable-pretraining) library
+- 🎓 **Applying for PhD positions starting Fall 2028** in robotics & embodied AI. If your group works on any of the above, I'd love to chat!
+
+### 🙋 A bit about me
+
+- 📍 Sc.M. in ECE at Brown (2026–2028), after a CS undergrad at BNBU in China 🇨🇳
+- 🎸 15 years of guitar. If the code won't compile, I'm probably playing something
+- 🤖 Dream combo: robots 🤝 music (yes, that's what the banner is about)
 
 ### 📄 Papers
 
-- **SCGC**: Sparse Control-Guided Gaussian Splatting with Contrastive Learning · *ACM VRCAI 2025* · [paper](https://doi.org/10.1145/3779232.3779453)
-- **MambaGuard-MOO**: Multi-Objective Safe Drug Recommendation · *IEEE BigData 2025 Workshop*
+- **SCGC**: Sparse Control-Guided Gaussian Splatting with Contrastive Learning · *ACM SIGGRAPH VRCAI 2025* · [paper](https://doi.org/10.1145/3779232.3779453) · [code](https://github.com/Eric031212/SCGC)
+- **MambaGuard-MOO**: Multi-Objective Safe Drug Recommendation with Contrastive Learning · *IEEE BigData 2025 Workshop* · [code](https://github.com/Eric031212/MambaGuard-MOO)
 
 ### 🧰 Usually found using
 
@@ -38,22 +52,10 @@
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
-### 🔬 Research, in one line each
-
-<details>
-<summary><b>Click to expand</b> 👇</summary>
-<br>
-
-- 🌫️ **SCGC**: sparse control points + contrastive learning to make Gaussian Splatting more consistent across views
-- 🤝 **RetHOI**: text-to-3D human–object interaction with diffusion + RetNet; much less foot-skating, faster inference
-- 💊 **MambaGuard-MOO**: Mamba-based drug recommendation that balances effectiveness against drug–drug interaction risk
-
-</details>
-
 ---
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1200&color=6E9EF0&center=true&vCenter=true&width=520&lines=Gaussian+splats+by+day+%F0%9F%A7%8A;Guitar+by+night+%F0%9F%8E%B8;Teaching+3D+humans+to+hold+cups+%E2%98%95;Open-sourcing+my+old+code+%F0%9F%93%A6" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1200&color=6E9EF0&center=true&vCenter=true&width=520&lines=See+%E2%86%92+Understand+%E2%86%92+Interact+%F0%9F%A4%96;Gaussian+splats+by+day+%F0%9F%A7%8A;Guitar+by+night+%F0%9F%8E%B8;Seeking+a+PhD+%C2%B7+Fall+2028+%F0%9F%8E%93" alt="Typing animation" />
 </p>
 
 <p align="center">
