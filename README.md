@@ -28,7 +28,7 @@ One question ties my work together: **how can a robot see, understand, and act i
 ### 🌱 Right now
 
 - 🦾 **T2HOI** (main focus): teaching a simulated humanoid with dexterous hands to interact with objects from language, so the motion actually works in physics. With Prof. Huaizu Jiang's group and Zichong Meng at Northeastern University
-- 🩺 **Prompting medical VLMs** with Dr. Jiaxi Yang (Columbia): a training-free study of how prompting affects the reliability of general vs. medical vision-language models. Under review at **MIDL 2027**
+- 🩺 **Prompting medical VLMs** with Dr. Jiaxi Yang (Columbia): a training-free study of how prompting affects the reliability of general vs. medical vision-language models. Under review at **MIDL 2027** · [code](https://github.com/Eric031212/med-vlm-prompting)
 - 🔧 Open source: I added **SSL-EY** to the [stable-pretraining](https://github.com/galilai-group/stable-pretraining) library
 - 🎓 **Applying for PhD positions starting Fall 2028** in robotics & embodied AI. If your group works on any of the above, I'd love to chat!
 
